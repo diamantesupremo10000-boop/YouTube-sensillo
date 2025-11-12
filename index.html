@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Clone | Tema Oscuro</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="header__left">
+            <button id="menu-btn" class="icon-btn"><span class="material-icons">menu</span></button>
+            <div class="logo">
+                <span class="material-icons logo__icon">play_arrow</span>
+                <span class="logo__text">YouTube Clone</span>
+            </div>
+        </div>
+        <div class="header__center">
+            <input type="text" placeholder="Buscar">
+            <button class="icon-btn search-btn"><span class="material-icons">search</span></button>
+        </div>
+        <div class="header__right">
+            <button class="icon-btn"><span class="material-icons">video_call</span></button>
+            <button class="icon-btn"><span class="material-icons">notifications</span></button>
+            <div class="avatar">U</div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <nav class="sidebar" id="sidebar">
+            <a href="#" class="sidebar__link active"><span class="material-icons">home</span>Inicio</a>
+            <a href="#" class="sidebar__link"><span class="material-icons">explore</span>Explorar</a>
+            <a href="#" class="sidebar__link"><span class="material-icons">subscriptions</span>Suscripciones</a>
+            <hr>
+            <a href="#" class="sidebar__link"><span class="material-icons">video_library</span>Biblioteca</a>
+            <a href="#" class="sidebar__link"><span class="material-icons">history</span>Historial</a>
+            <a href="#" class="sidebar__link"><span class="material-icons">watch_later</span>Ver más tarde</a>
+        </nav>
+
+        <main class="video-grid">
+            <article class="video-card">
+                <img src="https://via.placeholder.com/320x180/1a1a1a/aaaaaa?text=Thumbnail+1" alt="Miniatura de video" class="video-card__thumbnail">
+                <div class="video-card__details">
+                    <div class="avatar small-avatar">C</div>
+                    <div class="video-card__meta">
+                        <h3 class="video-card__title">Título Impactante del Video Ejemplo Número Uno</h3>
+                        <p class="video-card__channel">Nombre del Canal Pro</p>
+                        <p class="video-card__stats">1.2M vistas • hace 3 días</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="video-card">
+                <img src="https://via.placeholder.com/320x180/2a2a2a/aaaaaa?text=Thumbnail+2" alt="Miniatura de video" class="video-card__thumbnail">
+                <div class="video-card__details">
+                    <div class="avatar small-avatar">D</div>
+                    <div class="video-card__meta">
+                        <h3 class="video-card__title">Tutorial de CSS Grid y Flexbox Avanzado y Práctico</h3>
+                        <p class="video-card__channel">Programación Genial</p>
+                        <p class="video-card__stats">450K vistas • hace 2 semanas</p>
+                    </div>
+                </div>
+            </article>
+            
+            <article class="video-card">
+                <img src="https://via.placeholder.com/320x180/3a3a3a/aaaaaa?text=Thumbnail+3" alt="Miniatura de video" class="video-card__thumbnail">
+                <div class="video-card__details">
+                    <div class="avatar small-avatar">E</div>
+                    <div class="video-card__meta">
+                        <h3 class="video-card__title">Las 10 Mejores Recetas de Postres Rápidos para 2024</h3>
+                        <p class="video-card__channel">Cocina Fácil Hoy</p>
+                        <p class="video-card__stats">92K vistas • hace 1 día</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="video-card">
+                <img src="https://via.placeholder.com/320x180/4a4a4a/aaaaaa?text=Thumbnail+4" alt="Miniatura de video" class="video-card__thumbnail">
+                <div class="video-card__details">
+                    <div class="avatar small-avatar">F</div>
+                    <div class="video-card__meta">
+                        <h3 class="video-card__title">Análisis Completo del Último Smartphone de Alta Gama</h3>
+                        <p class="video-card__channel">Tech Review</p>
+                        <p class="video-card__stats">2.5M vistas • hace 1 mes</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="video-card">
+                <img src="https://via.placeholder.com/320x180/1a1a1a/aaaaaa?text=Thumbnail+5" alt="Miniatura de video" class="video-card__thumbnail">
+                <div class="video-card__details">
+                    <div class="avatar small-avatar">G</div>
+                    <div class="video-card__meta">
+                        <h3 class="video-card__title">Viaje a las Montañas: Un Documental Visual Impresionante</h3>
+                        <p class="video-card__channel">Mundo y Naturaleza</p>
+                        <p class="video-card__stats">600K vistas • hace 5 días</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="video-card">
+                <img src="https://via.placeholder.com/320x180/2a2a2a/aaaaaa?text=Thumbnail+6" alt="Miniatura de video" class="video-card__thumbnail">
+                <div class="video-card__details">
+                    <div class="avatar small-avatar">H</div>
+                    <div class="video-card__meta">
+                        <h3 class="video-card__title">Cómo Dominar el Uso de JavaScript Puro en 7 Días</h3>
+                        <p class="video-card__channel">Frontend Máster</p>
+                        <p class="video-card__stats">88K vistas • hace 4 semanas</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="video-card">
+                <img src="https://via.placeholder.com/320x180/3a3a3a/aaaaaa?text=Thumbnail+7" alt="Miniatura de video" class="video-card__thumbnail">
+                <div class="video-card__details">
+                    <div class="avatar small-avatar">I</div>
+                    <div class="video-card__meta">
+                        <h3 class="video-card__title">Sesión de Música Lo-Fi para Concentración y Estudio</h3>
+                        <p class="video-card__channel">Lo-Fi Beats</p>
+                        <p class="video-card__stats">5.1M vistas • hace 2 meses</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="video-card">
+                <img src="https://via.placeholder.com/320x180/4a4a4a/aaaaaa?text=Thumbnail+8" alt="Miniatura de video" class="video-card__thumbnail">
+                <div class="video-card__details">
+                    <div class="avatar small-avatar">J</div>
+                    <div class="video-card__meta">
+                        <h3 class="video-card__title">Resumen de Noticias Mundiales Importantes de la Semana</h3>
+                        <p class="video-card__channel">Noticias Ahora</p>
+                        <p class="video-card__stats">320K vistas • hace 2 días</p>
+                    </div>
+                </div>
+            </article>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
